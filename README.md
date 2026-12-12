@@ -1,1 +1,0 @@
-# Wilker_Milhomem_IA_Generativa
